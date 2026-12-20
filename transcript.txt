@@ -1,0 +1,9 @@
+$ python run.py 
+covertype medium 7741 7750 extra correct 9
+  gains 9 losses 0 exact p=0.003906
+  gains 259 losses 250 exact p=0.722932
+Balanced accuracy change 0.006193
+adult medium 4384 4387 extra correct 3
+  gains 3 losses 0 exact p=0.250000
+  gains 616 losses 613 exact p=0.954509
+Balanced accuracy change -0.001895
