@@ -58,3 +58,11 @@ python run.py --file "$SRC/results/benchmark_summary.csv"
 Run `python check.py` from the repository root with Python 3.12. This checks the decision logic with bundled inputs without making model calls.
 
 The [interactive demo](https://himanshu748.github.io/tabpfn-workshop/uncertainty/) is hosted in the shared gallery. This repository contains the standalone project extracted from [the original folder](https://github.com/himanshu748/tabpfn-workshop/tree/main/uncertainty).
+
+## Measure disagreements directly
+
+The exact two-sided McNemar test uses only discordant pairs. A net gain of nine can come from very different numbers of wins and losses. Treat each dataset as exploratory.
+
+Run `python paired.py --self-test` with SciPy to exercise the logic on synthetic pairs. For new matched predictions install `tabpfn-client==0.11.6 pandas numpy scikit-learn scipy`, set TABPFN_TOKEN privately and run `python paired.py` to estimate the combined cost on Adult and Covertype. Use `python paired.py --live-cap N` only to authorize hosted inference on both public datasets. N is a combined token estimate ceiling. Actual billing may differ. Each mode uses the same held-out rows and the script prints elapsed time and accuracy.
+
+The bundled aggregate logs cannot recover individual disagreements. No new hosted results are claimed here.
